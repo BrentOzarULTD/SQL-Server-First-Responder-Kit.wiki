@@ -1,0 +1,2 @@
+===Blog Posts===
+*Introducing sp_BlitzLock: For Troubleshooting SQL Server Deadlocks: https://www.brentozar.com/archive/2017/12/introducing-sp_blitzlock-troubleshooting-sql-server-deadlocks/
