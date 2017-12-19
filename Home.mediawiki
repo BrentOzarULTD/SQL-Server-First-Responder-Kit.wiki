@@ -1,3 +1,6 @@
+==SQL Server First Responder Kit: [https://www.brentozar.com/responder/ brentozar.com]==
+
 ===Blog Posts===
-*SQL Server First Responder Kit: [https://www.brentozar.com/responder/ brentozar.com]
+
+*sp_BlitzFirst: [https://www.brentozar.com/askbrent/ brentozar.com]
 *Introducing sp_BlitzLock: For Troubleshooting SQL Server Deadlocks: [https://www.brentozar.com/archive/2017/12/introducing-sp_blitzlock-troubleshooting-sql-server-deadlocks/ brentozar.com]
