@@ -9,8 +9,9 @@
 
 1. Create new database on RDS called DBATools
 2. Install Ola Hallergen into DBATools
-3. Unzip firstresponder and Install-All-Scripts.sql to DBATools
-4. Execute sp_blitzfirst and create tables in DBATools
+3. Unzip firstresponder 
+4. Open Install-All-Scripts.sql and execute in the DBATools database
+5. Execute sp_blitzfirst and sp_Blitz to create the tables in DBATools
 
 
 
